@@ -1,5 +1,7 @@
 # Installation du kit Beaba
 
+![](http://450ppm.be/wp-content/uploads/2025/03/beaba_banner.png)
+
 ## 1. Installation du modem Wi-Fi
 Le modem Wi-Fi se connecte via un câble USB branché sur un port USB-C. Il doit être placé à distance du module de communication Zigbee, afin de limiter les interférences. Le module Zigbee est, quant à lui, fixé sur le hub central.
 
