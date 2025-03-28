@@ -1,3 +1,5 @@
+![](http://450ppm.be/wp-content/uploads/2025/03/beaba_banner.png)
+
 # Installation du kit Beaba
 
 ![](http://450ppm.be/wp-content/uploads/2025/03/beaba_banner.png)
